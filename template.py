@@ -1,4 +1,4 @@
-NAME = "NAME"
+NAME = "PRANEE"
 YEAR = "YEAR"
 
 print("Git&Hub, " + YEAR)
